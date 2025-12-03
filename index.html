@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xamaxis Movie Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎬 Movie & TV Search</h1>
+        <p>Find your favorite entertainment instantly</p>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search for a movie (e.g., Batman)...">
+        </div>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Fetching data...</p>
+        </div>
+
+        <div id="error-message" class="hidden"></div>
+
+        <div id="results-container" class="grid-container">
+            <div class="empty-state">Start typing to search for movies...</div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
